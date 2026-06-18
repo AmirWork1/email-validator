@@ -1,0 +1,13 @@
+{
+  "name": "email-phone-validator",
+  "version": "1.0.0",
+  "description": "Advanced Email and Phone Validator",
+  "main": "src/utils/validators.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
